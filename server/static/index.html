@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reaper Control</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <main id="app">
+        <header>
+            <h1>Reaper Control</h1>
+            <p class="hint">Try: <code>play</code>, <code>stop</code>, <code>pause</code>, <code>record</code>, <code>rewind</code>, <code>forward</code>, <code>go to 30</code>, <code>mute track 2</code>, <code>arm 1</code>, <code>unmute the third track</code>.</p>
+        </header>
+        <div id="log" aria-live="polite"></div>
+        <form id="form" autocomplete="off">
+            <input id="input" type="text" placeholder="Command..." autofocus>
+            <button type="submit">Send</button>
+        </form>
+    </main>
+    <script src="/static/app.js"></script>
+</body>
+</html>
