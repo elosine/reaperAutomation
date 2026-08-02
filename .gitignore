@@ -8,3 +8,6 @@ __pycache__/
 .vscode/
 .idea/
 .claude/
+
+# Local-only config template
+.env.example
